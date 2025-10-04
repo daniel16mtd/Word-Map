@@ -1,0 +1,136 @@
+*{
+    padding: 00px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html{
+    background-color: rgb(180, 179, 178);
+    scroll-behavior:auto ;
+}
+
+header{
+    position: sticky;
+    top: 0px;
+    padding: 20px;
+    width: 50%;
+    border-radius: 00px 200px 200px 00px;
+    background-color: rgba(92, 91, 97, 0.6);
+    backdrop-filter: blur(6px);
+}
+
+header h1{
+
+    font-size: 40px;
+    padding: 10px;
+    border: 1px solid rgb(212, 156, 245);
+    border-radius: 00px 200px 200px 00px;
+    box-shadow: 0px 0px 10px rgb(36, 11, 129);
+    text-align:center;
+    color: white;
+    text-shadow: 0px 0px 10px rgb(45, 8, 80);
+}
+
+section{
+display: inline-flex;
+
+}
+
+ul:active{
+    transform: scale(1.1);
+}
+
+
+section ul{
+    transition: 0.03s;
+    box-shadow: 0px 0px 10px black;
+    position: relative;
+    left: 70px;
+    top: 20px;
+    width: 400px;
+    height: 200px;
+    overflow: hidden;
+    border: 1px solid rgb(59, 57, 57);
+    padding: 26px;
+    background-color: rgb(27, 28, 31);
+    color: rgb(161, 160, 160);
+  
+}
+
+section main img{
+    margin: 3% 5%;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.829);
+    transition: 0.1s;
+    width: 100%;
+}
+
+
+
+li {
+display: inline-flex;
+}
+
+ul li img{
+    border: 1px solid rgb(61, 61, 61);
+    box-shadow: 0px 0px 10px rgba(90, 89, 89, 0.6);
+    width: 40%;
+    width: 50%;
+}
+
+
+
+section main img:active{
+    transform: scale(1.05);
+    box-shadow: 0px 0px 10px rgb(0, 0, 0);
+    border:1px solid white;
+}
+
+
+#legend h3{
+    color: rgb(19, 6, 66);
+    font-size: 30px;
+    text-shadow: 0px 0px 10px rgb(255, 255, 255);
+    position: relative;
+    margin-left: 4%;
+    text-decoration: underline;
+}
+
+
+
+
+ol li{
+    margin: 10px;
+}
+
+section#list{
+    width: 300px;
+    left: 750px;
+    top: 430px;
+    position: absolute;
+    align-items: right;
+    display: grid;
+}
+
+#list ol a{
+    text-decoration: none;
+    color: rgb(10, 11, 22);
+    transition: 0.05s;
+    border-radius: 10px;
+    
+}
+
+
+#list ol a:hover{
+    background-color: aquamarine;
+    padding: 10px;
+    text-decoration: underline;
+    
+}
+
+
+footer{
+    text-align: center;
+    background-color: rgb(139, 139, 139);
+    padding: 100px;
+}
+
